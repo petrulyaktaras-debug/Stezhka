@@ -3,6 +3,7 @@
   padding: 0;
   box-sizing: border-box;
 }
+/**/
 body {
   font-family: Unbounded, sans-serif;
   min-width: 1280px;
@@ -131,7 +132,7 @@ ul {
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
 }
 
-/*tours-contant*/
+/*tours-content*/
 .tours {
   width: 100%;
   max-width: 1190px;
@@ -154,7 +155,7 @@ ul {
   gap: 24px;
   margin: 0;
   padding: 0;
-  list-style: none; /* прибирає крапки */
+  list-style: none;
   margin-bottom: 24px;
 }
 
