@@ -1,0 +1,191 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Unbounded, sans-serif;
+  min-width: 1280px;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+ul {
+  list-style: none;
+}
+#header {
+  width: 100%;
+  max-width: 1240px;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 24px;
+  margin: 0 auto;
+  margin-bottom: 45px;
+
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  flex-wrap: wrap;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #ffffff;
+}
+.logo {
+  line-height: 1.15;
+  font-size: 26px;
+  color: #143d33;
+  font-family: Unbounded, sans-serif;
+  text-align: center;
+}
+.nav-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 90px;
+  width: 100%;
+  text-align: center;
+}
+.nav-item {
+  margin-left: 20px;
+  font-size: 16px;
+  color: #143d33;
+}
+.nav-item:hover {
+  color: #4d585e;
+}
+.nav-item:active {
+  color: #4d585e;
+}
+/*CONTACTS*/ /*CONTACTS*/ /*CONTACTS*/ /*CONTACTS*/ /*CONTACTS*/ /*CONTACTS*/ /*CONTACTS*/ /*CONTACTS*/ /*CONTACTS*/ /*CONTACTS*/ /*CONTACTS*/ /*CONTACTS*/
+.hero-contacts {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1190px;
+  margin: 0 auto;
+  padding-left: 20px;
+  padding-right: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 48px;
+  margin-right: 140px;
+}
+.hero-h1 {
+  font-family: Unbounded, sans-serif;
+  line-height: 1.15;
+  margin: 0;
+  font-size: 48px;
+  margin-top: 40px;
+  color: #143d33;
+}
+p {
+  color: #143d33;
+  font-family: UnbUnbounded, sans-serif;
+
+  margin-top: 30px;
+}
+.description a {
+  color: #143d33;
+  font:
+    400 17px/1.6 'Nunito Sans',
+    sans-serif;
+}
+.text {
+  box-sizing: border-box;
+  width: 50%;
+  width: 200px;
+  min-height: 48px;
+  padding: 12px;
+  border: 2px solid #cfe3ec;
+  border-radius: 8px;
+  font:
+    400 16px 'Nunito Sans',
+    sans-serif;
+  margin-bottom: 20px;
+  color: #143d33;
+}
+
+.description {
+  width: 526px;
+  height: 493px;
+  flex: 0 0 526px;
+}
+
+.application {
+  width: 526px;
+  height: 493px;
+  flex: 0 0 526px;
+  display: flex;
+  flex-direction: column;
+  margin-top: 60px;
+}
+.name {
+  width: 100%;
+  height: 49px;
+  margin-bottom: 30px;
+}
+.email {
+  width: 100%;
+  height: 49px;
+  margin-bottom: 30px;
+}
+.tour {
+  width: 100%;
+  height: 49px;
+  margin-bottom: 30px;
+}
+.select {
+  width: 100%;
+}
+.text {
+  width: 100%;
+  height: 150px;
+  margin-bottom: 30px;
+}
+.tour-btn {
+  display: inline-block;
+  padding: 14px 32px;
+  border: 0;
+  border-radius: 999px;
+  background: #f2b632;
+  color: #143d33;
+  font:
+    700 17px 'Nunito Sans',
+    sans-serif;
+  align-self: flex-start;
+  transition:
+    transform 0.1s,
+    box-shadow 0.2s;
+}
+.tour-btn:hover {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
+}
+.tour-btn:active {
+  transform: translateY(2px) scale(0.97);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+#footer {
+  background: #143d33;
+  color: #f6f8f7;
+  padding: 40px 0;
+  margin-top: auto;
+  margin-top: 210px;
+}
+.footer-content {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+b {
+  font-family: Unbounded, sans-serif;
+  line-height: 1.15;
+  margin: 0;
+  font-size: 22px;
+  color: #f6f8f7;
+}
+.footer-description {
+  color: #f6f8f7;
+}

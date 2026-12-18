@@ -1,0 +1,317 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Unbounded, sans-serif;
+  min-width: 1280px;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+ul {
+  list-style: none;
+}
+#header {
+  width: 100%;
+  max-width: 1240px;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 24px;
+  margin: 0 auto;
+
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  flex-wrap: wrap;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #fff;
+}
+.logo {
+  line-height: 1.15;
+  font-size: 26px;
+  color: #143d33;
+}
+.nav-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 90px;
+  width: 100%;
+  text-align: center;
+}
+.nav-item {
+  margin-left: 20px;
+  font-size: 16px;
+  color: #143d33;
+}
+.nav-item:hover {
+  color: #4d585e;
+}
+.nav-item:active {
+  color: #4d585e;
+}
+
+#main {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1190px;
+  margin: 0 auto;
+  padding-left: 20px;
+  padding-right: 20px;
+  position: relative;
+}
+.hero {
+  margin-top: 30px;
+  height: 600px;
+  border-radius: 28px;
+  overflow: hidden;
+  background: #cfe3ec;
+  text-align: center;
+  clip-path: inset(0 round 28px);
+  position: relative;
+}
+.hero-content {
+  padding: 56px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+.style-img {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 240px;
+  background: #4f7d5c;
+  clip-path: polygon(
+    0 70%,
+    20% 25%,
+    35% 60%,
+    62% 0,
+    80% 50%,
+    90% 35%,
+    100% 55%,
+    100% 100%,
+    0 100%
+  );
+}
+.style-img-2 {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 140px;
+  background: #143d33;
+  clip-path: polygon(
+    0 40%,
+    14% 10%,
+    40% 75%,
+    58% 30%,
+    75% 65%,
+    92% 5%,
+    100% 30%,
+    100% 100%,
+    0 100%
+  );
+}
+h1 {
+  font-family: Unbounded, sans-serif;
+  line-height: 1.15;
+  margin: 0;
+  font-size: 52px;
+  max-width: 820px;
+}
+.hero-button {
+  display: inline-block;
+  padding: 14px 32px;
+  border: 0;
+  border-radius: 999px;
+  background: #f2b632;
+  color: #1a4137;
+  font:
+    700 17px 'Nunito Sans',
+    sans-serif;
+}
+.hero-button:hover {
+  background: #f2b632;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+}
+.hero-button:active {
+  background: #f2b632;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+  transform: translateY(2px);
+}
+/*SECTION TOURS*/
+.tours {
+  width: 100%;
+  max-width: 1190px;
+  margin: 0 auto;
+  padding-left: 20px;
+  padding-right: 20px;
+  margin-top: 30px;
+}
+.tours-title {
+  font-family: Unbounded, sans-serif;
+  line-height: 1.15;
+  margin: 0;
+  font-size: 28px;
+  font-weight: 500;
+  margin-bottom: 24px;
+}
+.tours-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none; /* прибирає крапки */
+  margin-bottom: 24px;
+}
+
+.tour-card {
+  flex: 1 1 300px;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid #e3e3e3;
+  border-radius: 16px;
+  overflow: hidden;
+
+  transition:
+    transform 0.1s,
+    box-shadow 0.2s;
+}
+.tour-card-button:active {
+  transform: translateY(2px) scale(0.97);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+.tour-card-button:hover {
+  background: #4d585e;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+}
+
+.tour-card img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.tour-card-content {
+  padding: 16px;
+}
+.tour-card-title {
+  font-family: Unbounded, sans-serif;
+  line-height: 1.15;
+  margin: 0;
+  font-size: 18px;
+  font-weight: 500;
+}
+.tour-card-description {
+  margin: 8px 0 16px;
+}
+.tour-card-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: center;
+}
+.tour-card-button {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 999px;
+  background: #143d33;
+  color: #fff;
+  text-decoration: none;
+}
+.tour-card-button:hover {
+  background: #4d585e;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+}
+/*TRIP*/
+.trip {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+.trip-title {
+  font-family: Unbounded, sans-serif;
+  line-height: 1.15;
+  margin: 0;
+  font-size: 28px;
+  font-weight: 500;
+  margin-bottom: 24px;
+}
+.trip-card-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+.trip-card {
+  flex: 1 1 280px;
+  border-top: 3px solid #143d33;
+  padding-top: 16px;
+
+  transition:
+    transform 0.08s,
+    box-shadow 0.12s;
+}
+.trip-card:hover {
+  transform: translateY(2px) scale(1.02);
+  box-shadow: 0 1px 3px rgb(255, 255, 255);
+}
+.trip-card:active {
+  background: #ffffff;
+  box-shadow: 0 3px 6px rgb(255, 255, 255);
+}
+.trip-choise {
+  font-family: Unbounded, sans-serif;
+  line-height: 1.15;
+  margin: 0;
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+/*FOOTER*/
+#footer {
+  background: #143d33;
+  color: #f6f8f7;
+  padding: 40px 0;
+  margin-top: auto;
+  margin-top: 210px;
+}
+.footer-content {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+b {
+  font-family: Unbounded, sans-serif;
+  line-height: 1.15;
+  margin: 0;
+  font-size: 22px;
+  color: #f6f8f7;
+}
+.footer-description {
+  color: #f6f8f7;
+}
+#header {
+  font-family: Unbounded, sans-serif;
+  align-items: center; /* вирівнює логотип і меню по висоті */
+}
+
+#header .logo {
+  font-size: 26px;
+  font-weight: 700;
+  color: #143d33;
+}
