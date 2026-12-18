@@ -1,0 +1,237 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Unbounded, sans-serif;
+  min-width: 1280px;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+ul {
+  list-style: none;
+}
+#header {
+  width: 100%;
+  max-width: 1240px;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 24px;
+  margin: 0 auto;
+
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  flex-wrap: wrap;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #fff;
+}
+.logo {
+  line-height: 1.15;
+  font-size: 26px;
+  color: #143d33;
+}
+.nav-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 90px;
+  width: 100%;
+  text-align: center;
+}
+.nav-item {
+  margin-left: 20px;
+  font-size: 16px;
+  color: #143d33;
+}
+.nav-item:hover {
+  color: #4d585e;
+}
+.nav-item:active {
+  color: #4d585e;
+}
+/*TOUR-GOVERLA*/ /*TOUR-GOVERLA*/ /*TOUR-GOVERLA*/ /*TOUR-GOVERLA*/ /*TOUR-GOVERLA*/ /*TOUR-GOVERLA*/
+
+.tour-goverla {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+.mountain-image-container {
+  position: relative;
+  height: 320px;
+  border-radius: 28px;
+  overflow: hidden;
+  background: #cfe3ec;
+  margin: 30px 0;
+}
+.big-mountain {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 230px;
+  background: #4f7d5c;
+  clip-path: polygon(
+    0 70%,
+    20% 25%,
+    35% 60%,
+    62% 0,
+    80% 50%,
+    90% 35%,
+    100% 55%,
+    100% 100%,
+    0 100%
+  );
+}
+.small-mountain {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 140px;
+  background: #143d33;
+  clip-path: polygon(
+    0 40%,
+    14% 10%,
+    40% 75%,
+    58% 30%,
+    75% 65%,
+    92% 5%,
+    100% 30%,
+    100% 100%,
+    0 100%
+  );
+}
+p {
+  max-width: 644px; /* було width: 644px */
+  font-size: 17px;
+}
+
+.span,
+.span-1 {
+  max-width: 644px; /* було width: 644px */
+  min-height: 79px; /* було height: 79px, щоб текст не вилазив */
+  display: flex;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid #cfe3ec;
+}
+
+.goverla-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 48px;
+  margin-top: 40px;
+  align-items: flex-start;
+}
+
+.goverla-content {
+  flex: 2 1 500px;
+  margin-left: 300px;
+}
+
+h1 {
+  font-family: Unbounded, sans-serif;
+  line-height: 1.15;
+  margin: 0;
+  font-size: 44px;
+}
+
+h2 {
+  font-family: Unbounded, sans-serif;
+  line-height: 1.15;
+  margin: 0;
+  font-size: 28px;
+  font-weight: 500;
+}
+.h2 {
+  font-family: Unbounded, sans-serif;
+  line-height: 1.15;
+  margin: 0;
+  font-size: 28px;
+  font-weight: 500;
+  margin-top: 32px;
+}
+.li {
+  display: flex;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid #cfe3ec;
+}
+
+#aside {
+  flex: 1 1 280px;
+  max-width: 340px;
+  margin-left: auto; /* притискає до правого краю */
+  background: #fff;
+  border-radius: 16px;
+  padding: 0 28px 28px; /* або padding: 0, якщо фон не потрібен */
+  position: sticky; /* необов'язково: aside «прилипає» при прокрутці */
+  top: 20px;
+  top: 100px;
+}
+.aside-div {
+  font-family: Unbounded, sans-serif;
+  line-height: 1.15;
+  margin: 0;
+  font-size: 30px;
+}
+#aside p {
+  margin: 8px 0 20px;
+}
+.btn {
+  display: inline-block;
+  padding: 14px 32px;
+  border: 0;
+  border-radius: 999px;
+  background: #f2b632;
+  color: #143d33;
+  font:
+    700 17px 'Nunito Sans',
+    sans-serif;
+  transition:
+    transform 0.08s,
+    box-shadow 0.12s;
+}
+.btn:hover {
+  transform: translateY(2px) scale(1.02);
+  box-shadow: 0 1px 3px rgb(255, 255, 255);
+}
+.btn:active {
+  background: #ffffff;
+  box-shadow: 0 3px 6px rgb(255, 255, 255);
+}
+/*FOOTER*/
+#footer {
+  background: #143d33;
+  color: #f6f8f7;
+  padding: 40px 0;
+  margin-top: auto;
+  margin-top: 210px;
+}
+.footer-content {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+b {
+  font-family: Unbounded, sans-serif;
+  line-height: 1.15;
+  margin: 0;
+  font-size: 22px;
+  color: #f6f8f7;
+}
+.footer-description {
+  color: #f6f8f7;
+}

@@ -3,6 +3,10 @@
   padding: 0;
   box-sizing: border-box;
 }
+<<<<<<< HEAD
+=======
+/**/
+>>>>>>> b3ad71f3b2523ee19c339ae40b2ff20ec8dbe3ca
 body {
   font-family: Unbounded, sans-serif;
   min-width: 1280px;
@@ -131,7 +135,11 @@ ul {
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
 }
 
+<<<<<<< HEAD
 /*tours-contant*/
+=======
+/*tours-content*/
+>>>>>>> b3ad71f3b2523ee19c339ae40b2ff20ec8dbe3ca
 .tours {
   width: 100%;
   max-width: 1190px;
@@ -154,7 +162,11 @@ ul {
   gap: 24px;
   margin: 0;
   padding: 0;
+<<<<<<< HEAD
   list-style: none; /* прибирає крапки */
+=======
+  list-style: none;
+>>>>>>> b3ad71f3b2523ee19c339ae40b2ff20ec8dbe3ca
   margin-bottom: 24px;
 }
 

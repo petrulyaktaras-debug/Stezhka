@@ -1,0 +1,249 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/**/
+body {
+  font-family: Unbounded, sans-serif;
+  min-width: 1280px;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+ul {
+  list-style: none;
+}
+#header {
+  width: 100%;
+  max-width: 1240px;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 24px;
+  margin: 0 auto;
+
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  flex-wrap: wrap;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #fff;
+}
+.logo {
+  line-height: 1.15;
+  font-size: 26px;
+  color: #143d33;
+}
+.nav-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 90px;
+  width: 100%;
+  text-align: center;
+}
+.nav-item {
+  margin-left: 20px;
+  font-size: 16px;
+  color: #143d33;
+}
+.nav-item:hover {
+  color: #4d585e;
+}
+.nav-item:active {
+  color: #4d585e;
+}
+/*TOURS*/ /*TOURS*/ /*TOURS*/ /*TOURS*/ /*TOURS*/ /*TOURS*/ /*TOURS*/ /*TOURS*/
+#main {
+  width: 1320px;
+  height: 1100px;
+}
+.tours-content {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding-left: 20px;
+  padding-right: 20px;
+  margin-left: 200px;
+  margin-top: 100px;
+}
+.tours-h1 {
+  font-family: Unbounded, sans-serif;
+  line-height: 1.15;
+  margin: 0;
+  font-size: 48px;
+}
+.tour-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 24px 0;
+}
+.button-nav-1 {
+  display: inline-flex;
+  align-items: center; /* по вертикалі */
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 24px;
+  border-radius: 999px;
+  border: 2px solid #143d33;
+  background: #143d33;
+  color: #f6f8f7;
+  font:
+    700 16px 'Nunito Sans',
+    sans-serif;
+}
+.button-nav {
+  display: inline-flex;
+  align-items: center; /* по вертикалі */
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 24px;
+  border-radius: 999px;
+  border: 2px solid #143d33;
+  background: #f6f8f7;
+  color: #143d33;
+  font:
+    700 16px 'Nunito Sans',
+    sans-serif;
+}
+.button-nav {
+  transition:
+    transform 0.1s,
+    box-shadow 0.2s;
+}
+.button-nav:hover {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
+  background-color: #143d33;
+  color: #fff;
+}
+.button-nav:active {
+  transform: translateY(2px) scale(0.97);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+.button-nav-1 {
+  transition:
+    transform 0.1s,
+    box-shadow 0.2s;
+}
+.button-nav-1:hover {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
+  color: #ffffff;
+}
+.button-nav-1:active {
+  transform: translateY(2px) scale(0.97);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+/*tours-content*/
+.tours {
+  width: 100%;
+  max-width: 1190px;
+  margin: 0 auto;
+  padding-left: 20px;
+  padding-right: 20px;
+  margin-top: 30px;
+}
+.tours-title {
+  font-family: Unbounded, sans-serif;
+  line-height: 1.15;
+  margin: 0;
+  font-size: 28px;
+  font-weight: 500;
+  margin-bottom: 24px;
+}
+.tours-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  margin-bottom: 24px;
+}
+
+.tour-card {
+  flex: 1 1 350px;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid #e3e3e3;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.tour-card img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.tour-card-content {
+  padding: 16px;
+}
+.tour-card-title {
+  font-family: Unbounded, sans-serif;
+  line-height: 1.15;
+  margin: 0;
+  font-size: 18px;
+  font-weight: 500;
+}
+.tour-card-description {
+  margin: 8px 0 16px;
+}
+.tour-card-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: center;
+}
+.tour-card-button {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 999px;
+  background: #143d33;
+  color: #fff;
+  text-decoration: none;
+
+  transition:
+    transform 0.1s,
+    box-shadow 0.2s;
+}
+.tour-card-button:active {
+  transform: translateY(2px) scale(0.97);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+.tour-card-button:hover {
+  background: #4d585e;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+}
+/*FOOTER*/
+#footer {
+  background: #143d33;
+  color: #f6f8f7;
+  padding: 40px 0;
+  margin-top: auto;
+  margin-top: 30px;
+}
+.footer-content {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+b {
+  font-family: Unbounded, sans-serif;
+  line-height: 1.15;
+  margin: 0;
+  font-size: 22px;
+  color: #f6f8f7;
+}
+.footer-description {
+  color: #f6f8f7;
+}
