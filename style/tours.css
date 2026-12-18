@@ -13,6 +13,7 @@ a {
   color: inherit;
 }
 ul {
+  list-style: none;
 }
 #header {
   width: 100%;
@@ -82,6 +83,9 @@ ul {
   margin: 24px 0;
 }
 .button-nav-1 {
+  display: inline-flex;
+  align-items: center; /* по вертикалі */
+  justify-content: center;
   min-height: 44px;
   padding: 0 24px;
   border-radius: 999px;
@@ -93,6 +97,9 @@ ul {
     sans-serif;
 }
 .button-nav {
+  display: inline-flex;
+  align-items: center; /* по вертикалі */
+  justify-content: center;
   min-height: 44px;
   padding: 0 24px;
   border-radius: 999px;
