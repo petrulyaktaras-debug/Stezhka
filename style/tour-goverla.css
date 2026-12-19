@@ -192,23 +192,26 @@ h2 {
   padding: 14px 32px;
   border: 0;
   border-radius: 999px;
-  background: #f2b632;
-  color: #143d33;
+  border: 2px solid #143d33;
+  background: #f6f8f7;
+  color: #000000;
   font:
-    700 17px 'Nunito Sans',
+    700 16px 'Nunito Sans',
     sans-serif;
   transition:
-    transform 0.08s,
-    box-shadow 0.12s;
+    transform 0.1s,
+    box-shadow 0.2s;
 }
 .btn:hover {
-  transform: translateY(2px) scale(1.02);
-  box-shadow: 0 1px 3px rgb(255, 255, 255);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
+  background-color: #143d33;
+  color: #fff;
 }
 .btn:active {
-  background: #ffffff;
-  box-shadow: 0 3px 6px rgb(255, 255, 255);
+  transform: translateY(2px) scale(0.97);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
 }
+
 /*FOOTER*/
 #footer {
   background: #143d33;

@@ -65,21 +65,35 @@ ul {
   position: relative;
 }
 .hero {
-  margin-top: 30px;
+  position: relative;
+  margin: 30px auto 0;
+  width: 1100px;
+  max-width: 100%;
   height: 600px;
   border-radius: 28px;
   overflow: hidden;
-  background: #cfe3ec;
-  text-align: center;
-  clip-path: inset(0 round 28px);
-  position: relative;
 }
+
+.hero-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
 .hero-content {
+  position: relative;
+  z-index: 1;
+  height: 100%;
   padding: 56px 24px;
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
   gap: 20px;
+  text-align: center;
 }
 .style-img {
   position: absolute;
@@ -131,20 +145,24 @@ h1 {
   padding: 14px 32px;
   border: 0;
   border-radius: 999px;
-  background: #f2b632;
-  color: #1a4137;
+  border: 2px solid #143d33;
+  background: #f6f8f7;
+  color: #000000;
   font:
-    700 17px 'Nunito Sans',
+    700 16px 'Nunito Sans',
     sans-serif;
+  transition:
+    transform 0.1s,
+    box-shadow 0.2s;
 }
 .hero-button:hover {
-  background: #f2b632;
-  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
+  background-color: #143d33;
+  color: #fff;
 }
 .hero-button:active {
-  background: #f2b632;
-  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
-  transform: translateY(2px);
+  transform: translateY(2px) scale(0.97);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
 }
 /*SECTION TOURS*/
 .tours {
@@ -225,14 +243,26 @@ h1 {
   display: inline-block;
   padding: 10px 20px;
   border-radius: 999px;
-  background: #143d33;
-  color: #fff;
-  text-decoration: none;
+  border: 2px solid #143d33;
+  background: #f6f8f7;
+  color: #000000;
+  font:
+    700 16px 'Nunito Sans',
+    sans-serif;
+  transition:
+    transform 0.1s,
+    box-shadow 0.2s;
 }
 .tour-card-button:hover {
-  background: #4d585e;
-  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
+  background-color: #143d33;
+  color: #fff;
 }
+.tour-card-button:active {
+  transform: translateY(2px) scale(0.97);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
 /*TRIP*/
 .trip {
   box-sizing: border-box;

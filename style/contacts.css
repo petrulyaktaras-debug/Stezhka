@@ -145,18 +145,20 @@ p {
   padding: 14px 32px;
   border: 0;
   border-radius: 999px;
-  background: #f2b632;
-  color: #143d33;
+  border: 2px solid #143d33;
+  background: #f6f8f7;
+  color: #000000;
   font:
-    700 17px 'Nunito Sans',
+    700 16px 'Nunito Sans',
     sans-serif;
-  align-self: flex-start;
   transition:
     transform 0.1s,
     box-shadow 0.2s;
 }
 .tour-btn:hover {
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
+  background-color: #143d33;
+  color: #fff;
 }
 .tour-btn:active {
   transform: translateY(2px) scale(0.97);
